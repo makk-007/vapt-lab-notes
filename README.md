@@ -286,7 +286,6 @@ to confirm the only interface is on `labnet` before attacking anything.
 ### Minor observations
 
 - Metasploitable's DHCP lease shows no hostname (`-`). The old system does not announce one when requesting an address. Harmless.
-- Stray escape characters (`^[[D`) in terminal output came from arrow keys pressed while a command ran. Harmless.
 
 ## Evidence
 
