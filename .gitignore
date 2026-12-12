@@ -1,0 +1,11 @@
+# VM disks and downloads
+*.qcow2
+*.iso
+*.7z
+*.ova
+
+# Raw captures and secrets
+*.pcap
+*.pcapng
+*.env
+*credentials*
